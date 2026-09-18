@@ -57,5 +57,3 @@ I have hands-on experience with the full product development cycle: from niche r
 - ✉️ [Email](mailto:vladislav.katsubo@gmail.com)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/vlad-katsubo/)
 - 📱 [Telegram](https://t.me/vlad_katsubo)
-
-Я бы не писал “Middle” в первом блоке. На GitHub README лучше позиционироваться шире: iOS Developer / Product-Minded Engineer. “Middle” ограничивает восприятие, особенно если ты уже делаешь ownership, growth-интеграции, paywalls, web2app, retention и AI tooling.
